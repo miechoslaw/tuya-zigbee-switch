@@ -253,7 +253,7 @@ DIN_RELAY_TUYA_TS0011:
   firmware_image_type: 45599
   build: yes
   status: in_progress
-  info: test
+  info: test01
   threads: null
   store: null
 DIN_RELAY_TUYA_TS011F_PM:
